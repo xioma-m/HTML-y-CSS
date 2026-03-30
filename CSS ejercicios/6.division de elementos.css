@@ -1,0 +1,33 @@
+body {
+    background-color: purple;
+}
+
+header {
+    background-color: blueviolet;
+    height: 150px;
+    width: 700px;
+    color: yellow;
+}
+
+nav {
+    background-color: lightgreen;
+    height: 340px;
+    width: 250px;
+    display: table-cell;
+    color: gray;
+}
+
+article {
+    background-color: lightsalmon;
+    height: 340px;
+    width: 450px;
+    display: table-cell;
+    color: gray;
+}
+
+footer {
+    background-color: blueviolet;
+    height: 95px;
+    width: 700px;
+    color: yellow;
+}

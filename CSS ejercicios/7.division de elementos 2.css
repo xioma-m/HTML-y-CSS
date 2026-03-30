@@ -1,0 +1,76 @@
+body {
+    background-color: purple;
+}
+
+header {
+    background-color: blueviolet;
+    height: 150px;
+    width: 700px;
+    color: yellow;
+}
+
+nav {
+    background-color: lightgreen;
+    height: 340px;
+    width: 250px;
+    display: table-cell;
+    color: gray;
+}
+
+.article2 {
+    background-color: lightsalmon;
+    height: 340px;
+    width: 450px;
+    display: table-cell;
+    color: gray;
+}
+
+.footer {
+    background-color: blueviolet;
+    height: 95px;
+    width: 700px;
+    color: yellow;
+}
+
+.section1 {
+    width: 20%;
+    border: 2px solid black;
+    display: table-cell;
+}
+
+.artsection {
+    width: 60%;
+    border: 2px solid black;
+    display: table-cell;
+}
+
+.section2 {
+    width: 20%;
+    border: 2px solid black;
+    display: table-cell;
+}
+
+.ancho50 {
+    width: 50%;
+    border: 2px solid black;
+    display: table-cell;
+}
+
+ #parrafo1 {
+    width: 33%;
+    border: 2px solid black;
+    display: inline-block;
+    display: table-cell;
+}
+
+span {
+    width:33%;
+    border: 2px solid black;
+    display: table-cell;
+}
+
+#parrafo2 {
+    width: 34%;
+    border: 2px solid black;
+    display: table-cell;
+}

@@ -1,0 +1,32 @@
+body {
+    background-color: #ccffcc;
+}
+
+#section1 {
+    background-color: yellow;
+    height: 300px;
+    width:580px;
+    border-color:brown;
+    border-radius: 8px;
+    border-style: dashed;
+    padding: 10px 25px 33px 44px;
+}
+
+ #parrafo-s2 {
+    background-color: white;
+    color: magenta;
+    height: 100px;
+    max-width: 100%;
+    margin: 15px 20 px 30 px 55px;
+    border-color: green;
+    border-radius:2px;
+    border-style: solid;
+    padding: 5px 15px 22px 10px;
+ }
+
+ span {
+    background-color: gray;
+    border-radius: 2px;
+    border-style: dotted;
+    border-color: pink;
+ }
